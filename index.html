@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Cours à domicile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #0f766e;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #0f766e;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background: #0d5f59;
+    }
+
+    .contact {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #222;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>📚 Cours à domicile</h1>
+  <p>Apprenez facilement depuis chez vous</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>👨‍🏫 À propos</h2>
+    <p>
+      Je propose des cours à domicile pour tous les niveaux :
+      primaire, collège et lycée.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>📖 Matières</h2>
+    <ul>
+      <li>Mathématiques</li>
+      <li>Français</li>
+      <li>Anglais</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>💰 Tarifs</h2>
+    <p>À partir de 15€/heure</p>
+  </div>
+
+  <div class="card contact">
+    <h2>📞 Contact</h2>
+    <p id="message">Cliquez pour afficher le numéro</p>
+    <button class="btn" onclick="afficherNumero()">Voir le numéro</button>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 - Cours à domicile
+</footer>
+
+<script>
+  function afficherNumero() {
+    document.getElementById("message").innerHTML = "📱 06 12 34 56 78";
+  }
+</script>
+
+</body>
+</html>
